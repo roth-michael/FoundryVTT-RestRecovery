@@ -1,5 +1,9 @@
 # Rest Recovery Changelog
 
+## Version 7.0.2
+- Fixed a bug where adding food/water to a rest would crash the dialog
+- Translation updates (thanks Kharmans!)
+
 ## Version 7.0.1
 - All references to "pact" spell slots now apply to any spells which "should" recover during short rests (based on `CONFIG.DND5E.restTypes.short.recoverSpellSlotTypes`)
 
